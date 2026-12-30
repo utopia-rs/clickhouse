@@ -13,7 +13,7 @@
 edition = "2024"
 rust-version = "1.100"
 name = "utopia-clickhouse"
-version = "0.1.0"
+version = "0.1.1"
 build = false
 publish = true
 autolib = false
@@ -23,11 +23,11 @@ autotests = false
 autobenches = false
 description = "Async ClickHouse HTTP client for bulk inserts and reads, built on utopia-client, utopia-dsn, and utopia-query."
 readme = "README.md"
-license = "BSD-3-Clause"
+license = "MIT"
 repository = "https://github.com/appwrite/appwrite"
 
 [package.metadata.utopia]
-category = "transport"
+category = "data"
 
 [features]
 default = ["span"]
@@ -44,17 +44,17 @@ version = "1"
 version = "2"
 
 [dependencies.utopia-async]
-version = "0.1.0"
+version = "0.1.2"
 
 [dependencies.utopia-client]
-version = "0.1.0"
+version = "0.1.2"
 default-features = false
 
 [dependencies.utopia-dsn]
-version = "0.1.0"
+version = "0.1.1"
 
 [dependencies.utopia-query]
-version = "0.1.0"
+version = "0.1.2"
 
 [dev-dependencies.tokio]
 version = "1"
